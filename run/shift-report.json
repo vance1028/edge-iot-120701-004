@@ -1,0 +1,51 @@
+{
+  "generatedAt": 61,
+  "ports": [
+    {
+      "channel": 1,
+      "boardId": "B",
+      "group": "g1",
+      "fault": "openLine",
+      "latestVerdict": "OPEN",
+      "reason": "已加 9mA 探测激励而钳表仍见零电流，故障在现场线路侧",
+      "swappable": false
+    },
+    {
+      "channel": 2,
+      "boardId": "C",
+      "group": "g1",
+      "fault": "boardDrift",
+      "latestVerdict": "REFERENCE_DRIFT",
+      "reason": "参考端响应窗 23..30 与已知参考 11..12 不相交",
+      "swappable": true
+    },
+    {
+      "channel": 3,
+      "boardId": "C",
+      "group": "isolated",
+      "fault": null,
+      "latestVerdict": "NORMAL",
+      "reason": "回路电流 4..4mA 处于活零点之上",
+      "swappable": false
+    }
+  ],
+  "observation": {
+    "channel": 1,
+    "maxGapSeconds": 10,
+    "window": [
+      17,
+      79
+    ],
+    "substituteRange": [
+      0,
+      60
+    ]
+  },
+  "nextConnection": {
+    "order": "next-view",
+    "channel": 1,
+    "preferred": "独立替代记录端（量程 0..60，超程段留缺，禁止插值）",
+    "isolatedChannel": 3,
+    "note": "隔离组 ch3 全程不受 g1 探测牵动，维持原连接连续采样"
+  }
+}

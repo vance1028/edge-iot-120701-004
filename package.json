@@ -8,6 +8,8 @@
   "type": "module",
   "scripts": {
     "probe": "node bench/probe.mjs",
+    "shift": "node src/main.mjs shift",
+    "shift:crash": "node src/main.mjs shift --crash",
     "test": "node --test"
   }
 }

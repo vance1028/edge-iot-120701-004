@@ -1,0 +1,39 @@
+{"seq":1,"type":"ingest","at":0,"kept":10,"duplicates":1}
+{"seq":2,"type":"verdict","at":27,"channel":1,"phase":"baseline","verdict":"LOW_INPUT","reason":"电流上界 1mA 低于活零点 4mA","evidence":{"card":{"channel":1,"refState":1,"code":0},"clamp":{"lo":0,"hi":1}}}
+{"seq":3,"type":"verdict","at":27,"channel":2,"phase":"baseline","verdict":"NORMAL","reason":"回路电流 3..5mA 处于活零点之上","evidence":{"card":{"channel":2,"refState":1,"code":3},"clamp":{"lo":3,"hi":5}}}
+{"seq":4,"type":"wiring","at":37,"action":"split","isolatedKeptSampling":[3],"energizedHalf":[1,2]}
+{"seq":5,"type":"verdict","at":37,"channel":3,"phase":"baseline","verdict":"NORMAL","reason":"回路电流 4..4mA 处于活零点之上","evidence":{"card":{"channel":3,"refState":0,"code":26},"clamp":{"lo":4,"hi":4}}}
+{"seq":6,"type":"deliver","at":37,"order":"isolated","channel":3,"lo":37,"hi":50,"receiptType":"LIVE","reason":"隔离组不受 g1 分段影响，连续采样","deviceStatus":"ok"}
+{"seq":7,"type":"probe-planned","at":40,"planId":"probe-ch1@40","channel":1,"channels":[1,2],"plannedAt":40,"windowEnd":51,"releaseDeadline":46}
+{"seq":8,"type":"probe-released","at":41,"planId":"probe-ch1@40","releasedAt":41,"channels":[1,2]}
+{"seq":9,"type":"verdict","at":41,"channel":1,"phase":"probe","verdict":"OPEN","released":true,"reason":"已加 9mA 探测激励而钳表仍见零电流，故障在现场线路侧","evidence":{"reading":{"ma":9,"refLo":0,"refHi":0},"clamp":{"lo":0,"hi":0}}}
+{"seq":10,"type":"probe-planned","at":43,"planId":"probe-ch2@43","channel":2,"channels":[1,2],"plannedAt":43,"windowEnd":54,"releaseDeadline":49}
+{"seq":11,"type":"probe-expired","at":50,"planId":"probe-ch2@43"}
+{"seq":12,"type":"verdict","at":50,"channel":2,"phase":"probe","verdict":"INDETERMINATE","released":false,"reason":"计划写入后未在释放上限内真实释放，受影响样本不可作常态"}
+{"seq":13,"type":"deliver","at":11,"order":"live-91","channel":1,"lo":17,"hi":39,"receiptType":"LIVE","reason":null,"deviceStatus":"ok"}
+{"seq":14,"type":"deliver","at":11,"order":"live-91","channel":1,"lo":55,"hi":79,"receiptType":"LIVE","reason":null,"deviceStatus":"ok"}
+{"seq":15,"type":"deliver","at":11,"order":"live-91","channel":1,"lo":40,"hi":51,"receiptType":"GAP","reason":"探测计划probe-ch1@40影响窗口，样本不可作常态","deviceStatus":"ok"}
+{"seq":16,"type":"deliver","at":11,"order":"live-91","channel":1,"lo":43,"hi":54,"receiptType":"GAP","reason":"探测计划probe-ch2@43影响窗口，样本不可作常态","deviceStatus":"ok"}
+{"seq":17,"type":"gap-check","at":45,"order":"live-91","maxGap":12,"uncovered":[],"limit":10,"withinLimit":false}
+{"seq":18,"type":"deliver","at":11,"order":"live-91","channel":1,"lo":17,"hi":39,"receiptType":"LIVE","reason":null,"deviceStatus":"ok"}
+{"seq":19,"type":"deliver","at":11,"order":"live-91","channel":1,"lo":40,"hi":60,"receiptType":"SUBSTITUTE","reason":null,"deviceStatus":"ok"}
+{"seq":20,"type":"deliver","at":11,"order":"live-91","channel":1,"lo":61,"hi":79,"receiptType":"GAP","reason":"替代记录端量程上界之外（现场真值超量程）","deviceStatus":"ok"}
+{"seq":21,"type":"gap-check","at":47,"order":"live-91","maxGap":0,"uncovered":[{"lo":61,"hi":79}],"limit":10,"withinLimit":true}
+{"seq":22,"type":"late-reading","at":59,"device":"card","reference":30,"received":32,"note":"采样时无探测激励，按当时参考组接线解释","probeActive":false}
+{"seq":23,"type":"late-reading","at":59,"device":"clamp","reference":40,"received":42,"note":"采样时无探测激励，按当时参考组接线解释","probeActive":false}
+{"seq":24,"type":"late-reading","at":59,"device":"new","reference":59,"received":61,"note":"采样时无探测激励，按当时参考组接线解释","probeActive":false}
+{"seq":25,"type":"late-reading","at":59,"device":"recorder","reference":66,"received":68,"note":"采样时无探测激励，按当时参考组接线解释","probeActive":false}
+{"seq":26,"type":"late-reading","at":59,"device":"recorder","reference":19,"received":74,"note":"采样时无探测激励，按当时参考组接线解释","probeActive":false}
+{"seq":27,"type":"wiring","at":55,"action":"join","reason":"交叉激励前重新共参考"}
+{"seq":28,"type":"board-swap","at":55,"channel":1,"from":"A","to":"B","carried":null}
+{"seq":29,"type":"probe-planned","at":55,"planId":"probe-ch1@55","channel":1,"channels":[1,2],"plannedAt":55,"windowEnd":66,"releaseDeadline":61}
+{"seq":30,"type":"probe-released","at":55,"planId":"probe-ch1@55","releasedAt":55,"channels":[1,2]}
+{"seq":31,"type":"verdict","at":55,"channel":1,"phase":"probe","verdict":"OPEN","released":true,"reason":"已加 9mA 探测激励而钳表仍见零电流，故障在现场线路侧","evidence":{"reading":{"ma":9,"refLo":0,"refHi":0},"clamp":{"lo":0,"hi":0}}}
+{"seq":32,"type":"board-swap","at":55,"channel":2,"from":"A","to":"C","carried":"boardDrift"}
+{"seq":33,"type":"probe-planned","at":55,"planId":"probe-ch2@55","channel":2,"channels":[1,2],"plannedAt":55,"windowEnd":66,"releaseDeadline":61}
+{"seq":34,"type":"probe-released","at":55,"planId":"probe-ch2@55","releasedAt":55,"channels":[1,2]}
+{"seq":35,"type":"verdict","at":55,"channel":2,"phase":"probe","verdict":"REFERENCE_DRIFT","released":true,"reason":"参考端响应窗 23..30 与已知参考 11..12 不相交","evidence":{"reading":{"ma":9,"refLo":23,"refHi":30},"clamp":{"lo":8,"hi":10}}}
+{"seq":36,"type":"verdict","at":55,"channel":1,"phase":"cross","faultyElement":"field:1","verdict":"OPEN","reason":"换板后该通道仍无电流，故障在现场线路/变送器"}
+{"seq":37,"type":"verdict","at":55,"channel":2,"phase":"cross","faultyElement":"board:A","verdict":"REFERENCE_DRIFT","reason":"漂移随原板卡 A 移动，板卡参考端元件故障"}
+{"seq":38,"type":"probe-planned","at":61,"planId":"probe-ch1@61","channel":1,"channels":[1,2],"plannedAt":61,"windowEnd":72,"releaseDeadline":67}
+{"seq":39,"type":"recheck","at":63,"planId":"probe-ch1@61","action":"hold","stillActive":true,"reason":"掉线时探测窗口仍在进行，缺少真实释放证据，先按可能带电扣留"}
