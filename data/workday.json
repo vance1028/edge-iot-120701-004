@@ -1,0 +1,197 @@
+{
+  "events": [
+    {
+      "reference": 7,
+      "received": 8,
+      "device": "card",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 65531,
+      "values": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "reference": 13,
+      "received": 14,
+      "device": "clamp",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 15,
+      "values": [
+        1,
+        0,
+        1,
+        11
+      ]
+    },
+    {
+      "reference": 19,
+      "received": 20,
+      "device": "recorder",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 28,
+      "values": [
+        1,
+        91,
+        52,
+        59,
+        1
+      ]
+    },
+    {
+      "reference": 30,
+      "received": 32,
+      "device": "card",
+      "boot": 1,
+      "sequence": 2,
+      "clock": 18,
+      "values": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "reference": 38,
+      "received": 39,
+      "device": "new",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 33,
+      "values": [
+        2,
+        9,
+        1,
+        8,
+        71
+      ]
+    },
+    {
+      "reference": 40,
+      "received": 42,
+      "device": "clamp",
+      "boot": 1,
+      "sequence": 2,
+      "clock": 42,
+      "values": [
+        3,
+        4,
+        5,
+        12
+      ]
+    },
+    {
+      "reference": 43,
+      "received": 43,
+      "device": "card",
+      "boot": 1,
+      "sequence": 3,
+      "clock": 31,
+      "values": [
+        1,
+        0,
+        0,
+        0,
+        71
+      ]
+    },
+    {
+      "reference": 48,
+      "received": 48,
+      "device": "clamp",
+      "boot": 1,
+      "sequence": 3,
+      "clock": 50,
+      "values": [
+        1,
+        6,
+        7,
+        11
+      ]
+    },
+    {
+      "reference": 59,
+      "received": 61,
+      "device": "new",
+      "boot": 1,
+      "sequence": 2,
+      "clock": 54,
+      "values": [
+        2,
+        0,
+        0,
+        2,
+        71
+      ]
+    },
+    {
+      "reference": 66,
+      "received": 68,
+      "device": "recorder",
+      "boot": 1,
+      "sequence": 2,
+      "clock": 75,
+      "values": [
+        1,
+        91,
+        55,
+        64,
+        0
+      ]
+    },
+    {
+      "reference": 19,
+      "received": 74,
+      "device": "recorder",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 28,
+      "values": [
+        1,
+        91,
+        52,
+        59,
+        1
+      ],
+      "relay": "backhaul"
+    }
+  ],
+  "orders": [
+    {
+      "id": "live-91",
+      "at": 11,
+      "channel": 1,
+      "number": 91,
+      "through": 79
+    },
+    {
+      "id": "repair",
+      "at": 27,
+      "suspects": [
+        1,
+        2
+      ],
+      "latest": 75
+    },
+    {
+      "id": "isolated",
+      "at": 37,
+      "channel": 3,
+      "number": 92
+    },
+    {
+      "id": "next-view",
+      "at": 61,
+      "channel": 1,
+      "number": 93
+    }
+  ]
+}

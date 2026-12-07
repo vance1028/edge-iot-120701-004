@@ -1,0 +1,116 @@
+{
+  "site": {
+    "groups": {
+      "g1": [
+        1,
+        2
+      ],
+      "isolated": [
+        3
+      ]
+    },
+    "referenceMap": {
+      "open": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "joined": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "electrical": {
+      "probeMa": 9,
+      "testSeconds": 11,
+      "openingCostSeconds": 4,
+      "releaseMaxSeconds": 6
+    },
+    "observation": {
+      "channel": 1,
+      "maxGapSeconds": 10,
+      "window": [
+        17,
+        79
+      ],
+      "substituteRange": [
+        0,
+        60
+      ]
+    },
+    "knownReferences": [
+      11,
+      12
+    ]
+  },
+  "devices": [
+    {
+      "name": "card",
+      "wire": "tcp",
+      "writable": true,
+      "width": 5,
+      "fields": "通道号、参考组状态、板上码、实际开关、激励号",
+      "idle": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "offset": 65524,
+      "maxErrorSeconds": 1
+    },
+    {
+      "name": "new",
+      "wire": "http",
+      "writable": true,
+      "width": 5,
+      "fields": "通道号、激励毫安、参考端读数下上界、实际窗口号",
+      "idle": [
+        2,
+        9,
+        1,
+        8,
+        71
+      ],
+      "offset": 65531,
+      "maxErrorSeconds": 2
+    },
+    {
+      "name": "clamp",
+      "wire": "tcp",
+      "writable": false,
+      "width": 4,
+      "fields": "通道号、电流下上界毫安、取样点号",
+      "idle": [
+        1,
+        0,
+        1,
+        11
+      ],
+      "offset": 2,
+      "maxErrorSeconds": 3
+    },
+    {
+      "name": "recorder",
+      "wire": "http",
+      "writable": true,
+      "width": 5,
+      "fields": "通道号、观测单号、观测下上界、实收类型",
+      "idle": [
+        1,
+        91,
+        52,
+        59,
+        1
+      ],
+      "offset": 9,
+      "maxErrorSeconds": 1
+    }
+  ]
+}
